@@ -1,0 +1,51 @@
+/* Custom styles for specific animations and layouts */
+
+body {
+    scroll-behavior: smooth;
+}
+
+/* Glassmorphism skill cards */
+.skill-card {
+    backdrop-filter: blur(5px);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px -5px rgba(6, 182, 212, 0.2);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #06b6d4;
+}
+
+/* Navbar active link styling (can be toggled with JS) */
+.nav-active {
+    color: #22d3ee;
+}
+
+/* Animation on scroll trigger classes */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
